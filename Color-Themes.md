@@ -26,7 +26,8 @@ M500 ;Save to EEPROM
 M997 ;Reboot
 ```
 
-
+## Red Theme
+![](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/2.0.x/themes/Red.jpg)
 ```
 ;Red Theme file
 ;
@@ -49,7 +50,8 @@ C11 E17 R8 G7 B4     ;Bar Fill
 ;
 C11 E0  ;Preview changes
 ```
-
+## Green Theme
+![](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/2.0.x/themes/Green.jpg)
 ```
 ;Green Theme file
 ;
