@@ -26,7 +26,7 @@ M500 ;Save to EEPROM
 M997 ;Reboot
 ```
 
-![Theme_Red](https://user-images.githubusercontent.com/2745567/115130960-a622d980-9fb9-11eb-850c-6d30399ff690.jpg)
+
 ```
 ;Red Theme file
 ;
@@ -50,7 +50,6 @@ C11 E17 R8 G7 B4     ;Bar Fill
 C11 E0  ;Preview changes
 ```
 
-![Theme_Green](https://user-images.githubusercontent.com/2745567/115130966-b20e9b80-9fb9-11eb-9c3a-9798843676d1.jpg)
 ```
 ;Green Theme file
 ;
@@ -73,29 +72,51 @@ C11 E17 R0 G10 B0    ;Bar Fill
 ;
 C11 E0  ;Preview changes
 ```
-## Green Theme
-![](https://github.com/mriscoc/Marlin_Ender3v2/raw/ba3d3d4c8289cd6f2fc4feae9e0e0138816d6646/themes/Blue.jpg)
+## Blue Theme
+![](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/2.0.x/themes/Blue.jpg)
 ```
-;Green Theme file
+;Blue theme file
 ;
-C11 E2  R0 G20 B0    ;Screen Background
-C11 E3  R0 G63 B0    ;Cursor
-C11 E4  R0 G31 B0    ;Title Background
+C11 E2  R2 G4 B6     ;Screen Background
+C11 E3  R0 G31 B31   ;Cursor
+C11 E4  R0 G20 B20   ;Title Background
 C11 E5  R31 G63 B31  ;Title Text
-C11 E6  R18 G63 B10  ;Text
-C11 E7  R0 G10 B0    ;Selected
-C11 E8  R31 G49 B9   ;Split Line
-C11 E9  R0 G63 B0    ;Highlight
-C11 E10 R0 G31 B0    ;Status Background
+C11 E6  R18 G63 B31  ;Text
+C11 E7  R6 G20 B20   ;Selected
+C11 E8  R0 G12 B16   ;Split Line
+C11 E9  R10 G40 B31  ;Highlight
+C11 E10 R0 G20 B20   ;Status Background
+C11 E11 R31 G56 B15  ;Status Text
+C11 E12 R6 G15 B8    ;Popup Background
+C11 E13 R26 G53 B26  ;Popup Text
+C11 E14 R30 G0 B15   ;Alert Background
+C11 E15 R31 G56 B15  ;Alert Text
+C11 E16 R31 G63 B31  ;Percent Text
+C11 E17 R0 G12 B16   ;Bar Fill
+;
+C11 E0  ;Preview changes
+```
+## Gray Theme
+![](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/2.0.x/themes/Gray.jpg)
+```
+;Gray theme file
+;
+C11 E2  R4 G8 B4     ;Screen Background
+C11 E3  R20 G40 B20  ;Cursor
+C11 E4  R10 G20 B10  ;Title Background
+C11 E5  R31 G63 B31  ;Title Text
+C11 E6  R26 G52 B26  ;Text
+C11 E7  R10 G20 B10  ;Selected
+C11 E8  R20 G40 B20  ;Split Line
+C11 E9  R20 G40 B20  ;Highlight
+C11 E10 R10 G20 B10  ;Status Background
 C11 E11 R31 G63 B31  ;Status Text
 C11 E12 R6 G15 B8    ;Popup Background
 C11 E13 R26 G53 B26  ;Popup Text
 C11 E14 R30 G0 B15   ;Alert Background
 C11 E15 R31 G56 B15  ;Alert Text
-C11 E16 R31 G49 B9   ;Percent Text
-C11 E17 R0 G10 B0    ;Bar Fill
+C11 E16 R31 G63 B31  ;Percent Text
+C11 E17 R10 G20 B10  ;Bar Fill
 ;
 C11 E0  ;Preview changes
 ```
-
-
