@@ -1,11 +1,14 @@
-## How to apply a color theme
+## How to apply a color theme   
 
-![](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/2.0.x/themes/Select_Colors.jpg)
-You can change the color of many UI elements going to the "Select color" sub menu in "Advances Settings" or loading a g-code file with special color commands, after change a color you must to save settings to the EEPROM to make it permanent.
+![](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/2.0.x/themes/Select_Colors.jpg)    
+
+You can change the color of many UI elements going to the "Select color" sub menu in "Advances Settings" or loading a g-code file with special color commands, after change a color you must to save settings to the EEPROM to make it permanent.   
 
 ## Default Theme
-![](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/2.0.x/themes/Print_Process.jpg)
-[Download](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/2.0.x/themes/default_theme.gcode)
+![](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/2.0.x/themes/Print_Process.jpg)    
+
+[Download](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/2.0.x/themes/default_theme.gcode)   
+
 ```
 ;Default theme file
 ;
@@ -31,8 +34,10 @@ M997 ;Reboot
 ```
 
 ## Red Theme
-![](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/2.0.x/themes/Red.jpg)
-[Download](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/2.0.x/themes/red_theme.gcode)
+![](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/2.0.x/themes/Red.jpg)   
+
+[Download](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/2.0.x/themes/red_theme.gcode)   
+
 ```
 ;Red Theme file
 ;
@@ -56,8 +61,10 @@ C11 E17 R8 G7 B4     ;Bar Fill
 C11 E0  ;Preview changes
 ```
 ## Green Theme
-![](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/2.0.x/themes/Green.jpg)
-[Download](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/2.0.x/themes/green_theme.gcode)
+![](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/2.0.x/themes/Green.jpg)   
+
+[Download](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/2.0.x/themes/green_theme.gcode)   
+
 ```
 ;Green Theme file
 ;
@@ -81,8 +88,10 @@ C11 E17 R0 G10 B0    ;Bar Fill
 C11 E0  ;Preview changes
 ```
 ## Blue Theme
-![](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/2.0.x/themes/Blue.jpg)
-[Download](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/2.0.x/themes/blue_theme.gcode)
+![](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/2.0.x/themes/Blue.jpg)   
+
+[Download](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/2.0.x/themes/blue_theme.gcode)   
+
 ```
 ;Blue theme file
 ;
@@ -106,8 +115,10 @@ C11 E17 R0 G12 B16   ;Bar Fill
 C11 E0  ;Preview changes
 ```
 ## Gray Theme
-![](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/2.0.x/themes/Gray.jpg)
-[Download](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/2.0.x/themes/gray_theme.gcode)
+![](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/2.0.x/themes/Gray.jpg)   
+
+[Download](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/2.0.x/themes/gray_theme.gcode)   
+
 ```
 ;Gray theme file
 ;
