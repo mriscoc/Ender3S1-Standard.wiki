@@ -1,5 +1,3 @@
-![](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/2.0.x/screenshots/Main_Process_ManualMesh.jpg)  
-
 ## How to make the Manual Mesh
 
 In latest version it is possible to launch the manual mesh from the screen, it automatically preheats the bed and allows you precisely adjust Z and go to the next point. Do not forget to save the mesh at the end.
