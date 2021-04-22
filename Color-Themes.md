@@ -2,7 +2,7 @@
 
 ![](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/2.0.x/themes/Select_Colors.jpg)    
 
-You can change the color of many UI elements going to the "Select color" sub menu in "Advances Settings" or loading a g-code file with special color commands, after change a color you must to save settings to the EEPROM to make it permanent.   
+You can change the color of many UI elements going to the "Select color" sub menu in "Advances Settings" or loading a g-code file with special color commands, after change a color you must to save settings to the EEPROM to make it permanent. If you want to apply a color theme, download the gcode file and "print", if you like the colors, make them permanent, saving the settings in the Control menu.  
 
 ## Default Theme
 ![](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/2.0.x/themes/Print_Process.jpg)    
