@@ -1,3 +1,5 @@
+## Manual install  
+
 1. Insert a blank and FAT32 formatted µSD in your PC/Mac
 2. Copy the .bin file to the root of the card
 3. Ensure that the name of the file was not previously used to update the printer.
@@ -8,4 +10,9 @@
 7. If you are upgrading from the original firmware or other fork, please restore defaults.
 8. Make the PID adjust and put the other calibration parameters
    
-If your display remains blank try with other µSD card, format it to FAT32 and put in a renamed .bin file.
+If your display remains blank try with other µSD card, format it to FAT32 and put in a renamed .bin file.  
+
+## Remote install  
+If you have Octoprint, install the plugin [Firmware Updater](https://plugins.octoprint.org/plugins/firmwareupdater/), with this plugin you be able to transfer and flash the firmware automatically.
+![](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/2.0.x/screenshots/octoprint-firmware-update.jpg)
+
