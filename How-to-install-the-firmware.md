@@ -13,6 +13,8 @@
 If your display remains blank try with other µSD card, format it to FAT32 and put in a renamed .bin file.  
 
 ## Remote install  
-If you have Octoprint, install the plugin [Firmware Updater](https://plugins.octoprint.org/plugins/firmwareupdater/), with this plugin you be able to transfer and flash the firmware automatically.
+If you have Octoprint, install the plugin [Firmware Updater] 
+ 
+(https://plugins.octoprint.org/plugins/firmwareupdater/), with this plugin you be able to transfer and flash the firmware automatically.
 ![](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/2.0.x/screenshots/octoprint-firmware-update.jpg)
 
