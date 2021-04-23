@@ -3,9 +3,14 @@ Octoprint users must install: https://plugins.octoprint.org/plugins/m73progress/
 ## Octoprint gcode scripts
 ![Octoprint-config1](https://user-images.githubusercontent.com/2745567/112699361-a7009980-8e59-11eb-91b8-055196d79a94.jpg)
 
+## Arc Welder
 Active the option "G90/G91 overrides relative extruder mode" in Octoprint if use the [Arc Welder](https://github.com/FormerLurker/ArcWelderPlugin#printer-settings) plugin.
-
 ![](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/2.0.x/screenshots/G90-G91.jpg)
+
+## EEPROM editor
+This firmware is compatible with the Octoprint plugin [https://plugins.octoprint.org/plugins/eeprom_marlin/](Marlin EEPROM Editor)
+![](https://plugins.octoprint.org/assets/img/plugins/eeprom_marlin/config.png)
+![](https://plugins.octoprint.org/assets/img/plugins/eeprom_marlin/backup.png)  
 
 ## Error Handling
 If you are getting a **M112 **kill error on your printer, change the error handling settings in Octoprint:  
