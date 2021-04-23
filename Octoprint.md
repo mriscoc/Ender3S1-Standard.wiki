@@ -1,4 +1,4 @@
-Octoprint users must install: https://plugins.octoprint.org/plugins/m73progress/ for update the progress bar and Print time when print from host. Also, the status line shows the last message received through the Marlin core or by the **M117 **command and it is not cleared automatically to avoid missing messages. It is recommended to install a plugin in your slicer or Octoprint ([Detailed Progress](https://plugins.octoprint.org/plugins/detailedprogress/), [DisplayLayerProgress](https://plugins.octoprint.org/plugins/DisplayLayerProgress/)) to embed M117 commands to see, for example, the layer and Z height.
+Octoprint users must install: https://plugins.octoprint.org/plugins/m73progress/ for update the progress bar and Print time when print from host. Also, the status line shows the last message received through the Marlin core or by the **M117** command and it is not cleared automatically to avoid missing messages. It is recommended to install a plugin in your slicer or Octoprint ([Detailed Progress](https://plugins.octoprint.org/plugins/detailedprogress/), [DisplayLayerProgress](https://plugins.octoprint.org/plugins/DisplayLayerProgress/)) to embed M117 commands to see, for example, the layer and Z height.
 
 ## Octoprint gcode scripts
 ![Octoprint-config1](https://user-images.githubusercontent.com/2745567/112699361-a7009980-8e59-11eb-91b8-055196d79a94.jpg)
@@ -13,5 +13,5 @@ This firmware is compatible with the Octoprint plugin [Marlin EEPROM Editor](htt
 ![](https://plugins.octoprint.org/assets/img/plugins/eeprom_marlin/backup.png)  
 
 ## Error Handling
-If you are getting a **M112 **kill error on your printer, change the error handling settings in Octoprint:  
+If you are getting a **M112** kill error on your printer, change the error handling settings in Octoprint:  
 ![](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/2.0.x/screenshots/octoprint-error-handling.png)
