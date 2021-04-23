@@ -7,8 +7,6 @@ Tutorials to get the z-offset:
 * https://www.youtube.com/watch?v=y_1Kg45APko
 * https://www.webcarpenter.com/blog/162-3D-Print---How-to-calibrate-Z-offset-with-a-BLTouch-bed-leveling-probe-sensor
 
-Do not forget to activate the option "G90/G91 overrides relative extruder mode" in Octoprint
-
 Put in the start Gcode script of the slicer (Cura, Simplify, Prusaslicer, Superslicer, etc.) after the `G28` the commands:
 ```
 G28 ; Home all axes
