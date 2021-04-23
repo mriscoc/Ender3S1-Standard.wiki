@@ -8,7 +8,7 @@ Active the option "G90/G91 overrides relative extruder mode" in Octoprint if use
 ![](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/2.0.x/screenshots/G90-G91.jpg)
 
 ## EEPROM editor
-This firmware is compatible with the Octoprint plugin [https://plugins.octoprint.org/plugins/eeprom_marlin/](Marlin EEPROM Editor)
+This firmware is compatible with the Octoprint plugin [Marlin EEPROM Editor](https://plugins.octoprint.org/plugins/eeprom_marlin/)
 ![](https://plugins.octoprint.org/assets/img/plugins/eeprom_marlin/config.png)
 ![](https://plugins.octoprint.org/assets/img/plugins/eeprom_marlin/backup.png)  
 
