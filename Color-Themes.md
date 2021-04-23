@@ -2,7 +2,17 @@
 
 ![](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/2.0.x/themes/Select_Colors.jpg)    
 
-You can change the color of many UI elements going to the "Select color" sub menu in "Advances Settings" or loading a g-code file with special color commands, after change a color you must to save settings to the EEPROM to make it permanent. If you want to apply a color theme, download the gcode file and "print", if you like the colors, make them permanent, saving the settings in the Control menu.  
+You can change the color of many UI elements going to the "Select color" sub menu in "Advances Settings" or loading a g-code file with special color commands, after change a color you must to save settings to the EEPROM to make it permanent. If you want to apply a color theme, download the gcode file and "print", if you like the colors, make them permanent, saving the settings in the Control menu.
+
+### Structure of the C11 g-code:
+```
+C11 En Rn Gn Bn
+```
+En : n refers to an UI element.
+Rn Gn Bn : Is the color on RGB (red, green, blue) format, for the DWIN display, the red and blue color can go from 0 to 31, and the green color from 0 to 63.
+
+![image](https://user-images.githubusercontent.com/2745567/115776634-f3b49300-a379-11eb-9bee-6df5e53ce556.png)
+  
 
 ## Default Theme
 ![](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/2.0.x/themes/Print_Process.jpg)    
