@@ -1,6 +1,6 @@
 Octoprint users must install: https://plugins.octoprint.org/plugins/m73progress/ for update the progress bar and Print time when print from host. Also, the status line shows the last message received through the Marlin core or by the **M117** command and it is not cleared automatically to avoid missing messages. It is recommended to install a plugin in your slicer or Octoprint ([Detailed Progress](https://plugins.octoprint.org/plugins/detailedprogress/), [DisplayLayerProgress](https://plugins.octoprint.org/plugins/DisplayLayerProgress/)) to embed M117 commands to see, for example, the layer and Z height.
 
-This firmware has a highspeed serial connection, please change the **Baudrate** to 250000 bps in host software as Octoprint
+This firmware has a highspeed serial connection, please change the **Baudrate** to 250000 bps in host software as Octoprint.  
 ![](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/2.0.x/screenshots/octoprint-serialconnection.png)
 
 ## Octoprint gcode scripts
