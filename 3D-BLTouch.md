@@ -1,4 +1,5 @@
 Connect 3DTouch/BLTouch to the 5pin Probe port on the Ender 3v2 board as indicated on (https://marlin.crc.id.au/images/bltouch_hookup_ender3_v2.jpg). It is not necessary to disconnect the z-endstop.   
+![](https://marlin.crc.id.au/images/bltouch_hookup_ender3_v2.jpg)
 
 ![](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/2.0.x/screenshots/Main_Process_bltouch.jpg)  
 
