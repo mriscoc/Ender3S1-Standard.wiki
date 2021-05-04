@@ -77,7 +77,8 @@ This firmware can be easily upgraded using a µSD card or trough binary file tra
 * Emergency Parser active
 * Advanced OK
 
-**Octoprint bed visualizer support**
+**Octoprint bed visualizer support**   
+
 <img src="https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/screenshots/Bed-visualizer.png" width="350" height="225" />
 
 ### Display enhancements
