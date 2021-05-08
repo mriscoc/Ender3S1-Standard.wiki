@@ -15,6 +15,15 @@ You can use the plugin [Bed Level Visualizer](https://plugins.octoprint.org/plug
 
 <img src="https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/screenshots/Bed-visualizer.png" width="500"/>
 
+### Use this code for the plugin:
+```
+M155 S30  ; set temperature reporting delay, use a value longer than the time it takes for your leveling command to complete.
+@BEDLEVELVISUALIZER  ; instruct plugin to start recording responses from printer.
+G28 O     ; Do an optional home
+G29 T     ; report the bed leveling mesh points.
+M155 S3   ; set the temperature reporting delay back to a shorter time span.
+```
+
 ## EEPROM editor
 This firmware is compatible with the Octoprint plugin [Marlin EEPROM Editor](https://plugins.octoprint.org/plugins/eeprom_marlin/)
 ![](https://plugins.octoprint.org/assets/img/plugins/eeprom_marlin/config.png)
