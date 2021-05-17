@@ -3,7 +3,7 @@ Octoprint users must install: https://plugins.octoprint.org/plugins/m73progress/
 ## Important ##
 Raspberry Pi and many other hosts energize the USB port through the +V pin, it can be dangerous for your host or for the printer connect a USB cable directly, see here https://community.octoprint.org/t/put-tape-on-the-5v-pin-why-and-how/13574. It is important that you disable the +V pins as indicated in the next picture.
 
-
+![USB +V disabling](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/screenshots/USB-disable-V.png)
 
 This firmware has a highspeed serial connection, please change the **Baudrate** to AUTO or 250000 bps in host software as Octoprint.  
 ![](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/screenshots/octoprint-serialconnection.png)
