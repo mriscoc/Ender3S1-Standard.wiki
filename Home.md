@@ -10,7 +10,7 @@ If you are an advanced user, you can get the last experimental version at the Te
 
 <img src="https://cdn.shopify.com/s/files/1/0046/3781/8929/files/1-11.jpg" width="320" height="320" />
 
-__You can download the lates binaries from the assets at the bottom of the (release page)[https://github.com/mriscoc/Marlin_Ender3v2/releases/latest]__ 
+You can download the __latest binaries__ from the assets at the bottom of the __[release page](https://github.com/mriscoc/Marlin_Ender3v2/releases/latest)__
 
 To know if you have the last release go to the info page in the display of your printer and compare the release build date with the name of the binary file. The filename follows the convention:  
   
