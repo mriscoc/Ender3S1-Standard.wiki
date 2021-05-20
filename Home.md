@@ -3,8 +3,8 @@ This is a professional and optimized firmware for Ender 3v2 3D printers. It is b
 
 There are two main versions:
 
-**Manual Mesh**: if you have the printer near to stock then use this version.
-**BLTouch**: use this version if you installed the 3D/BLTouch level sensor.
+- **Manual Mesh**: if you have the printer near to stock then use this version.
+- **BLTouch**: use this version if you installed the 3D/BLTouch level sensor.
 
 If you are an advanced user, you can get the last experimental version at the Telegram firmware group: https://t.me/Ender3v2_Firmware where we test the firmware and has new features added. When this version gets tested enough is renamed to BETA and is available to be tested by anyone, at this time, the previous BETA is released as Ender3v2. 5x5 and 3x3 references are about of the number of points in the leveling mesh. 422 refers to the mainboard version 4.2.2, and 427 is for the 4.2.7 mainboard version.   
 
