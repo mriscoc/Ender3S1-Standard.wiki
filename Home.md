@@ -1,6 +1,24 @@
 # Welcome to the best Ender 3v2 firmware
 This is a professional and optimized firmware for Ender 3v2 3D printers. It is based upon original Marlin repository and has many improvements from the bugfix branch. You can get the latest version here: https://github.com/mriscoc/Marlin_Ender3v2/releases/latest.
 
+There are two main versions:
+
+**Manual Mesh**: if you have the printer near to stock then use this version.
+**BLTouch**: use this version if you installed the 3D/BLTouch level sensor.
+
+If you are an advanced user, you can get the last experimental version at the Telegram firmware group: https://t.me/Ender3v2_Firmware where we test the firmware and has new features added. When this version gets tested enough is renamed to BETA and is available to be tested by anyone, at this time, the previous BETA is released as Ender3v2. 5x5 and 3x3 references are about of the number of points in the leveling mesh. 422 refers to the mainboard version 4.2.2, and 427 is for the 4.2.7 mainboard version.   
+
+<img src="https://cdn.shopify.com/s/files/1/0046/3781/8929/files/1-11.jpg" width="320" height="320" />
+
+__You can download the lates binaries from the assets at the bottom of the (release page)[https://github.com/mriscoc/Marlin_Ender3v2/releases/latest]__ 
+
+To know if you have the last release go to the info page in the display of your printer and compare the release build date with the name of the binary file. The filename follows the convention:  
+  
+**Manual mesh version:** Ender3v2-422-ManualMesh5x5-**YYYYMMDD-HHMMSS**.bin
+**3D/BLTouch version:**  Ender3v2-422-BLTouch5x5-**YYYYMMDD-HHMMSS**.bin
+  
+Where YYYYMMDD-HHMMSS indicates the date and time of the build. 
+
 ![](https://user-images.githubusercontent.com/2745567/112700517-58083380-8e5c-11eb-9b7a-419c111cb6e1.jpg)
 
 This firmware can be easily upgraded using a µSD card or trough binary file transfer protocol.
@@ -102,17 +120,6 @@ This firmware can be easily upgraded using a µSD card or trough binary file tra
 - [**How to apply a color theme**](https://github.com/mriscoc/Marlin_Ender3v2/wiki/Color-Themes)
 
 ## Remarks ##
-Please remember that it is a preliminary and bugfix release be careful. If you are an advanced user, you can get the last experimental version at the Telegram firmware group: https://t.me/Ender3v2_Firmware where we test the firmware and has new features added. When this version gets tested enough is renamed to BETA and is available to be tested by anyone, at this time, the previous BETA is released as Ender3v2. 5x5 and 3x3 references are about of the number of points in the leveling mesh. 422 refers to the mainboard version 4.2.2, and 427 is for the 4.2.7 mainboard version.   
-
-<img src="https://cdn.shopify.com/s/files/1/0046/3781/8929/files/1-11.jpg" width="320" height="320" />
-
-__The binary files of this release are up to date and you can download them from the assets at the bottom of this page__ to grab the current source files please go to https://github.com/mriscoc/Marlin_Ender3v2 then apply the correct configuration files from the configurations folder.
-
-For knows if you have the last release go to the info page in the display of your printer and compare the release build date with the name of the binary file. The filename follows the convention:  
-  
-**Manual mesh version:** Ender3v2-422-ManualMesh5x5-**YYYYMMDD-HHMMSS**.bin
-**3D/BLTouch version:**  Ender3v2-422-BLTouch5x5-**YYYYMMDD-HHMMSS**.bin
-  
-Where YYYYMMDD-HHMMSS indicates the date and time of the build.  
+Please remember that it is a preliminary and bugfix release be careful.  
   
 [<img src="https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif">](https://www.paypal.com/donate?business=85SPAAR6UZEE8&currency_code=USD)
