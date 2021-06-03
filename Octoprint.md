@@ -48,3 +48,5 @@ Install the plugin [Firmware Updater](https://plugins.octoprint.org/plugins/firm
 
 **Select file and press "Flash from file"**  
 ![](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/screenshots/octoprint-firmware-update-2.jpg)
+
+[![Watch the video](https://img.youtube.com/vi/Zv4aY6ALNLk/maxresdefault.jpg)](https://youtu.be/Zv4aY6ALNLk)
