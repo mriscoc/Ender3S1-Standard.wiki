@@ -10,7 +10,8 @@
 7. If you are upgrading from the original firmware or other fork, please restore defaults.
 8. Make the PID adjust and put the other calibration parameters
    
-If your display remains blank try with other µSD card, format it to FAT32 and put in a renamed .bin file.  
+If your display remains blank try with other µSD card, format it to FAT32 and put in a renamed .bin file.
+Upgrade the display firmware is not mandatory for this release.  
 
 ## Remote install  
 If you have Octoprint, install the plugin [Firmware Updater](https://plugins.octoprint.org/plugins/firmwareupdater/), with this plugin you be able to transfer and flash the firmware automatically.  
