@@ -1,4 +1,4 @@
-Place the 3D/BLTouch follow this guide:
+Place the 3D/BLTouch following this guide:
    
 ![](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/screenshots/BLTouch_position.png)
 
