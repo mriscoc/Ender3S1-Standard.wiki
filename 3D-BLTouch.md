@@ -3,7 +3,7 @@ Connect 3DTouch/BLTouch to the 5pin Probe port on the Ender 3v2 board as indicat
 
 ![](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/2.0.x/screenshots/Main_Process_bltouch.jpg)  
 
-The NOZZLE_TO_PROBE_OFFSET X and Y values are defined for the support: https://www.thingiverse.com/thing:4605354 use M851 or the [**Probe Offset menu**](https://github.com/mriscoc/Marlin_Ender3v2/wiki/Probe-Offsets-menu) on Advanced Settings to change according to your support, do not forget to save with M500. For the indicated support the z-offset is ~-1.7 mm, but you need to adjust it according your setup.  
+The NOZZLE_TO_PROBE_OFFSET X and Y values are defined for the support: https://www.thingiverse.com/thing:4605354 use M851 or the [**Probe Offset menu**](https://github.com/mriscoc/Marlin_Ender3v2/wiki/Probe-Offsets-menu) on Advanced Settings to change according to your support, do not forget to save with M500. For the indicated support the z-offset is ~-1.7 mm, but you need to adjust it according to your setup.  
 
 ## Tutorials to get the z-offset: ##
 * https://www.youtube.com/watch?v=y_1Kg45APko
