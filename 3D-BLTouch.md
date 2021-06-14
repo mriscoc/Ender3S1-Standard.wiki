@@ -12,7 +12,6 @@ The NOZZLE_TO_PROBE_OFFSET X and Y values are defined for the support: https://w
 
 ## Tutorials to get the z-offset: ##
 Steps to set the Z Offset:
-1. Menu Prepare / Auto home
 1. Level the bed with the leveling knobs, Menu Prepare / Manual Leveling (Bed tramming)
 1. Menu Prepare / Auto home
 1. Menu Prepare / Move Axis / Z <- 0.0
