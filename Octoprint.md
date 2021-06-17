@@ -11,6 +11,46 @@ This firmware has a highspeed serial connection, please change the **Baudrate** 
 ## Octoprint gcode scripts
 ![Octoprint-config1](https://user-images.githubusercontent.com/2745567/112699361-a7009980-8e59-11eb-91b8-055196d79a94.jpg)
 
+Before print job starts
+```
+M75 {{ event.name }}
+```
+After print job completes
+```
+M77 ; End print screen
+```
+After print job is cancelled
+```
+M77 ; End print screen
+M117 Print was cancelled
+ ; disable motors
+M84
+
+;disable all heaters
+{% snippet 'disable_hotends' %}
+{% snippet 'disable_bed' %}
+;disable fan
+M106 S0
+```
+After print job is paused
+```
+M76 ; Pause print screen
+M117 Print was paused
+```
+Before print job is resumed
+```
+M75 {{ event.name }}
+M117 Print was resumed
+```
+After connection to printer is established
+```
+M117 Octoprint is connected
+```
+Before connection to printer is closed
+```
+M117 Octoprint was disconnected
+```
+
 ## Arc Welder
 Active the option "G90/G91 overrides relative extruder mode" in Octoprint if use the [Arc Welder](https://github.com/FormerLurker/ArcWelderPlugin#printer-settings) plugin.
 ![](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/2.0.x/screenshots/G90-G91.jpg)
