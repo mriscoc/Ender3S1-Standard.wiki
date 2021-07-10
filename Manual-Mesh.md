@@ -7,3 +7,5 @@ Put in the start Gcode script of the slicer (Cura, Simplify, Prusaslicer, Supers
 G28 ; Home all axes
 M501 ; Get data from eeprom.
 M420 S1 Z2 ; Use mesh level upto 2 mm
+```
+[![Watch the video](https://img.youtube.com/vi/vcxM7-VK44k/maxresdefault.jpg)](https://youtu.be/vcxM7-VK44k)
