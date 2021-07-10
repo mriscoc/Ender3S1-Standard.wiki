@@ -50,6 +50,9 @@ Before connection to printer is closed
 ```
 M117 Octoprint was disconnected
 ```
+## Error Handling
+If you are getting a **M112** kill error on your printer, change the error handling settings in Octoprint:  
+![](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/2.0.x/screenshots/octoprint-error-handling.png)
 
 ## Arc Welder
 Active the option "G90/G91 overrides relative extruder mode" in Octoprint if use the [Arc Welder](https://github.com/FormerLurker/ArcWelderPlugin#printer-settings) plugin.
@@ -73,10 +76,6 @@ M155 S3   ; set the temperature reporting delay back to a shorter time span.
 This firmware is compatible with the Octoprint plugin [Marlin EEPROM Editor](https://plugins.octoprint.org/plugins/eeprom_marlin/)
 ![](https://plugins.octoprint.org/assets/img/plugins/eeprom_marlin/config.png)
 ![](https://plugins.octoprint.org/assets/img/plugins/eeprom_marlin/backup.png)  
-
-## Error Handling
-If you are getting a **M112** kill error on your printer, change the error handling settings in Octoprint:  
-![](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/2.0.x/screenshots/octoprint-error-handling.png)
 
 ## Remote firmware update
 Install the plugin [Firmware Updater](https://plugins.octoprint.org/plugins/firmwareupdater/), with this plugin you be able to transfer and flash the firmware automatically.  
