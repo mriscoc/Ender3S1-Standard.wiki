@@ -14,12 +14,15 @@ First download the **correct** script/plugin:
 ### For Prusa/Super Slicer
 
 Save the downloaded script in a **known location**  
+  
 ![Prusa 2](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/slicer%20scripts/prusa-superslicer/prusasettings2.png)  
   
 Write the location of your Python installation and script on the slicer **Print settings / Output options:**  
+  
 ![Prusa 3](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/slicer%20scripts/prusa-superslicer/prusasettings3.png)  
   
 In **printer settings / General** write 230x180 for the G-code thumbnails. The firmware **only recognizes** thumbnails with a size of **230x180** pixel   
+  
 ![Prusa 1](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/slicer%20scripts/prusa-superslicer/prusasettings1.png)  
   
   
