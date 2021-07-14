@@ -2,7 +2,7 @@ This firmware allows to show a preview of g-codes that have a thumbnail automati
 
 ![g-code preview](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/screenshots/thumbnail1.jpg)
 
-For be able to generate g-code with thumbnail it is necessary to install Python and a scrip/plugin in your slicer
+For be able to generate g-code with thumbnail it is necessary to install Python and a script/plugin in your slicer
 
 **First download the correct script/plugin:**  
 
@@ -11,22 +11,29 @@ For be able to generate g-code with thumbnail it is necessary to install Python 
 * [Cura](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/slicer%20scripts/cura/CreateJPEGThumbnail.py)
 
 ## Install the script/plugin  
-**For Prusa/Super Slicer**  
+
+### For Prusa/Super Slicer
+
+**Save the downloaded script in a known location**  
+![Prusa 2](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/slicer%20scripts/prusa-superslicer/prusasettings2.png)  
   
+**Write the location of your Python installation and script on the slicer Print settings / Output options:**  
+![Prusa 3](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/slicer%20scripts/prusa-superslicer/prusasettings3.png)  
+  
+**The firmware only recognizes thumbnails with a size of 230x180 pixel**   
 ![Prusa 1](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/slicer%20scripts/prusa-superslicer/prusasettings1.png)  
   
-![Prusa 2](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/slicer%20scripts/prusa-superslicer/prusasettings2.png)  
-
-
-**Print settings / Output options:**  
-![Prusa 3](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/slicer%20scripts/prusa-superslicer/prusasettings3.png)  
-
   
-**For Cura**  
-
+### For Cura
+  
+**Save the downloaded script in the custom script folder of Cura**  
+  
 ![Cura 1](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/slicer%20scripts/cura/curacopyscript.jpg)  
   
+**Press "Add a script" and Select the script from the post processing plugin popup in Cura**   
+
 ![Cura 2](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/slicer%20scripts/cura/curasettings1.png)  
-  
+   
+**The firmware only recognizes thumbnails with a size of 230x180 pixel**  
 ![Cura 3](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/slicer%20scripts/cura/curasettings2.png)  
   
