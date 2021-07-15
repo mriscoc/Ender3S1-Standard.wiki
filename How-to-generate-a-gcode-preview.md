@@ -2,7 +2,7 @@ This firmware allows to show a preview of g-codes that have a thumbnail automati
 
 ![g-code preview](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/screenshots/thumbnail1.jpg)
 
-For be able to generate g-code with thumbnail it is necessary to install Python and a script/plugin in your slicer
+For be able to generate g-code with thumbnail it is necessary to install [Python](https://www.python.org/downloads/) and a script/plugin in your slicer
 
 First download the **correct** script/plugin:  
 
