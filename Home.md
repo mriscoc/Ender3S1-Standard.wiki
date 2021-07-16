@@ -25,36 +25,51 @@ This firmware can be easily upgraded using a µSD card or trough binary file tra
 
 # Firmware features
 
-* 4.2.2 and 4.2.7 Board support
 * Improved support for Manual Mesh and 3D/BLTouch
+* 4.2.2, 4.2.7 Boards and V6 Volcano hotends support
 * Power Lost recovery enable by default (M413)
 * Manual leveling assistant 
 * Long filename support with scroll
 * Baby Z-Stepping
 * Firmware Retract
 * Advanced pause feature
-* Default park-head position x=240 y=220
-* Filament change on tune menu
-* Filament management (load/unload) in prepare menu
+* Configurable park-head position (default x=240 y=220)
+* Filament change support
+* Filament management (load/unload/park head) in prepare menu
 * Print Flow on Motion and Tune menu 
 * Home axis after motor disabling
 * Fastest Z feed rate
 * Live move for all motors but extruder
 * Support for S-curve Acceleration
 * Reboot printer item on control menu
-* Park-head item on filament management menu
 * Increase extruder feedrate limit to 150 for BMG users
-* Selectable runout sensor active state
+* Selectable runout sensor active state (LOW/HIGH)
 * Support for µSD extensions
+* PID popup with temperature plot
+* Lock screen
+* Editable physical dimensions
+* Mesh viewer
+* Assisted Bed Tramming
+* Custom pre-heat
+* Enable/disable beeps sound
+* Two decimal positions for axis coordinates value
+* PID moves the head to the center for more accuracy
 
 ### Manual mesh
-* Manual mesh leveling menu
+* Assisted manual mesh leveling menu
+* Selectable mesh points from 2x2 to 7x7
+* Mesh viewer
 
 ### 3D/BLTouch
 * Safe Probe Z-Homing
 * Bed auto level
 * High speed probe
 * Retry bed level on error
+* Mesh viewer
+* Assisted tramming
+* Selectable mesh points from 2x2 to 7x7
+
+Use the 2x2 mesh for first level you bed!
 
 <a href="https://youtu.be/qzYJC2AHbW8"><img src="https://img.youtube.com/vi/qzYJC2AHbW8/maxresdefault.jpg" width="640" height="400" /></a>  
   
@@ -65,8 +80,11 @@ This firmware can be easily upgraded using a µSD card or trough binary file tra
 * Enable M575 change baud rate by G-code
 * Extended M75 with filename support, use M75 {{ event.name }} in g-code script
 * Enable ARC and 'P' parameter to specify complete circles (G2/G3)
+* G35 support
+* M155 Geometry report
 * Support for special nonstandard Creality C G-Codes
 * Implemented C11 En Rn Gn Bn gcode for colorize UI elements
+* Added enhanced C12 g-code to get the bed z-value of a given X, Y point with a probe
 
 <img src="https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/2.0.x/themes/Select_Colors.jpg" width="270" height="480" /> 
 
@@ -74,12 +92,17 @@ This firmware can be easily upgraded using a µSD card or trough binary file tra
 * Home XYZ offsets menu
 * Probe offsets menu (BLTouch version)
 * Customizable park-head position
-* Launch PID for nozzle and bed
-* Filament run-out sensor with active state setup
+* Customizable bed size and z heigh up to 999 x 999 x 999
+* Launch PID for nozzle and bed with graphical feedback
+* Filament run-out sensor with active state setup (LOW/HIGH)
 * Filament load and unload lengths menu items in run-out menu
-* Power-loss recovery setup
+* Power-loss recovery enable/disable option
 * LCD Brightness control
 * Select Color Sub Menu
+* Beep/Sound enable/disable option
+* Selectable mesh point (BLTouch version)
+* Mesh viewer
+* Lock screen
 
 ### Special Octoprint / Host print support
 * High speed (250000 baud) serial communication
@@ -105,6 +128,7 @@ This firmware can be easily upgraded using a µSD card or trough binary file tra
 * PID auto tune progress on display
 * Leveling progress on display
 * Boot screen for M997
+* Transparent icons for better color theme adaptability
 
 **A lot of additions and fixes from Bugfix development branch**
 
