@@ -15,6 +15,8 @@ Rn Gn Bn: Is the color on RGB (red, green, blue) format, for the DWIN display, t
 
 ![image](https://user-images.githubusercontent.com/2745567/115776634-f3b49300-a379-11eb-9bee-6df5e53ce556.png)
   
+# Theme files
+You can change the UI element's color by "printing" a theme file, but you must first save that file on your µSD card using a PC, you cannot use Octoprint for print o upload a theme file.   
 
 ## Default Theme
 ![](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/themes/Print_Process.jpg)    
