@@ -14,7 +14,7 @@ You can download the __latest binaries__ from the assets at the bottom of the __
 
 To know if you have the last release go to the info page in the display of your printer and compare the release build date with the name of the binary file. The filename follows the convention:  
   
-**Manual mesh version:** Ender3v2-422-ManualMesh5x5-**YYYYMMDD-HHMMSS**.bin
+**Manual mesh version:** Ender3v2-422-ManualMesh5x5-**YYYYMMDD-HHMMSS**.bin  
 **3D/BLTouch version:**  Ender3v2-422-BLTouch5x5-**YYYYMMDD-HHMMSS**.bin
   
 Where YYYYMMDD-HHMMSS indicates the date and time of the build. 
