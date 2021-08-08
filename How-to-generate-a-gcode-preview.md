@@ -28,7 +28,8 @@ In **printer settings / General** write 230x180 for the G-code thumbnails. The f
   
 ### For Cura
   
-Save the downloaded script in the **custom script folder** of Cura inside of your user profile folder: `C:\Users\NameOfUser\AppData...` **AppData** could be a hidden folder, then, you must to write it on the address bar of the file explorer.
+Save the downloaded script in the **custom script folder** of Cura inside of your user profile folder: `C:\Users\NameOfUser\AppData...`  
+**AppData** could be a hidden folder, then, you must to write it on the address bar of the file explorer.
   
 ![Cura 1](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/slicer%20scripts/cura/curacopyscript.jpg)  
   
