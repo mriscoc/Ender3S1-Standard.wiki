@@ -4,7 +4,7 @@ This firmware allows to show a preview of g-codes that have a thumbnail automati
 
 For be able to generate g-code with thumbnail it is necessary to install [Python](https://www.python.org/downloads/) and a script/plugin in your slicer
 
-First download the **correct** script/plugin:  
+First download (use right-click and select "save link as...") the **correct** script/plugin:  
 
 * [Prusa/Super Slicer](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/slicer%20scripts/prusa-superslicer/CreateHeaderAndThumbnail.py)
 * [Cura](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/slicer%20scripts/cura/CreateJPEGThumbnail.py)
