@@ -104,7 +104,7 @@ Use the 2x2 mesh for first level you bed!
 * Mesh viewer
 * Lock screen
 
-### Special Octoprint / Host print support
+### Special Host print / Octoprint / Pronterface support
 * High speed (250000 baud) serial communication
 * In screen control of host printing (M73, M75-M77) 
 * Display messages on status line (M117)
