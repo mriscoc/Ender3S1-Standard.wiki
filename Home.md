@@ -108,7 +108,7 @@ Thank you for your support, I receive donations through [Patreon](https://www.pa
 * Added enhanced C12 g-code to get the bed z-value of a given X, Y point with a probe
 * Native support of marlin brightness and M256 g-code
 
-<img src="https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/2.0.x/themes/Select_Colors.jpg" width="270" height="480" /> 
+<img src="https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/themes/Select_Colors.jpg" width="270" height="480" /> 
 
 ### Advanced settings menu
 * Home XYZ offsets menu
