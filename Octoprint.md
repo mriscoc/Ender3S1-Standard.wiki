@@ -52,11 +52,11 @@ M117 Octoprint was disconnected
 ```
 ## Error Handling
 If you are getting a **M112** kill error on your printer, change the error handling settings in Octoprint:  
-![](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/2.0.x/screenshots/octoprint-error-handling.png)
+![](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/screenshots/octoprint-error-handling.png)
 
 ## Arc Welder
 Active the option "G90/G91 overrides relative extruder mode" in Octoprint if use the [Arc Welder](https://github.com/FormerLurker/ArcWelderPlugin#printer-settings) plugin.
-![](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/2.0.x/screenshots/G90-G91.jpg)
+![](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/screenshots/G90-G91.jpg)
 
 ## Bed level visualizer support
 You can use the plugin [Bed Level Visualizer](https://plugins.octoprint.org/plugins/bedlevelvisualizer/) to get an image and the data of the mesh leveling for manual mesh or bltouch.  
@@ -80,7 +80,7 @@ This firmware is compatible with the Octoprint plugin [Marlin EEPROM Editor](htt
 ## Remote firmware update
 Install the plugin [Firmware Updater](https://plugins.octoprint.org/plugins/firmwareupdater/), with this plugin you be able to transfer and flash the firmware automatically.  
   
-![](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/2.0.x/screenshots/octoprint-firmware-update.jpg)
+![](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/screenshots/octoprint-firmware-update.jpg)
 
 **For Ender 3v2**  
 ![](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/screenshots/octoprint-firmware-update-3.jpg)
@@ -88,4 +88,4 @@ Install the plugin [Firmware Updater](https://plugins.octoprint.org/plugins/firm
 **Select file and press "Flash from file"**  
 ![](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/screenshots/octoprint-firmware-update-2.jpg)
 
-[![Watch the video](https://i.ytimg.com/an_webp/Zv4aY6ALNLk/mqdefault_6s.webp?du=3000&sqp=COb2vYoG&rs=AOn4CLB1OChYaNmYhbflDWU-KSPrUBHa1Q)](https://youtu.be/Zv4aY6ALNLk)
+[![Watch the video](https://img.youtube.com/vi/Zv4aY6ALNLk/0.jpg)](https://youtu.be/Zv4aY6ALNLk)
