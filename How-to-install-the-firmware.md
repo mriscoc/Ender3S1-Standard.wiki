@@ -18,7 +18,7 @@ If you have Octoprint, install the plugin [Firmware Updater](https://plugins.oct
   
 ![](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/screenshots/octoprint-firmware-update.jpg)
 
-[![Watch the video](https://img.youtube.com/vi/Zv4aY6ALNLk/maxresdefault.jpg)](https://youtu.be/Zv4aY6ALNLk)
+[![Watch the video](https://img.youtube.com/vi/Zv4aY6ALNLk/0.jpg)](https://youtu.be/Zv4aY6ALNLk)
 
 
 https://youtu.be/Zv4aY6ALNLk
