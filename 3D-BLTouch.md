@@ -25,7 +25,10 @@ Steps to set the Z Offset:
 G28 ; Home all axes
 M420 S1 Z2 ; Use mesh level upto 2 mm
 ```
-
+>  Note: if you have your printer connected to Octoprint, and you try to print a g-code with the `M420` without 
+a valid mesh you can get an `M112` error. Please follow [this guide](https://github.com/mriscoc/Marlin_Ender3v2/wiki/Octoprint#error-handling)
+to change the error handing in Octoprint.  
+   
 [![Watch the video](https://img.youtube.com/vi/qzYJC2AHbW8/maxresdefault.jpg)](https://youtu.be/qzYJC2AHbW8)
 
 https://youtu.be/qzYJC2AHbW8
