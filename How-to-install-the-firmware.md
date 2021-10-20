@@ -10,7 +10,7 @@
 7. If you are upgrading from the original firmware or other fork, please restore defaults.
 8. Make the PID adjust and put the other calibration parameters
    
-If your display remains blank try with other µSD card, format it to FAT32 and put in a renamed .bin file.
+If your display remains blank try with other µSD card, format it to MBR, FAT32 and 4069 allocation unit and put in a renamed .bin file.
 Upgrade the display firmware is not mandatory for this release.  
 
 ## Remote install  
