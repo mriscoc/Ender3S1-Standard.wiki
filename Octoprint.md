@@ -1,7 +1,7 @@
 Octoprint users must install: https://plugins.octoprint.org/plugins/m73progress/ for update the progress bar and Print time when print from host. Also, the status line shows the last message received through the Marlin core or by the **M117** command and it is not cleared automatically to avoid missing messages. It is recommended to install a plugin in your slicer or Octoprint ([Detailed Progress](https://plugins.octoprint.org/plugins/detailedprogress/), [DisplayLayerProgress](https://plugins.octoprint.org/plugins/DisplayLayerProgress/)) to embed M117 commands to see, for example, the layer and Z height.
 
 ## Important ##
-Raspberry Pi and many other hosts energize the USB port through the +V pin, it can be dangerous for your host or for the printer connect a USB cable directly, see here https://community.octoprint.org/t/put-tape-on-the-5v-pin-why-and-how/13574. It is important that you disable the +V pins as indicated in the next picture.
+Raspberry Pi and many other hosts (PC) energize the USB port through the +V pin, it can be dangerous for your host or for the printer connect a USB cable directly, see here https://community.octoprint.org/t/put-tape-on-the-5v-pin-why-and-how/13574. It is important that you disable the +V pins as indicated in the next picture.
 
 ![USB +V disabling](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/screenshots/USB-disable-V.png)
 
