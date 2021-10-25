@@ -1,8 +1,12 @@
-This firmware allows to show a preview of g-codes that have a thumbnail automatically embedded using a script in the slicer. **Warning!** if you send the g-code file to the µSD using Octoprint, the thumbnail and any other information additional to pure g-code will be stripped.
+This firmware allows to show a preview of g-codes that have a thumbnail
+automatically embedded using a script in the slicer. **Warning!** if you send
+the g-code file to the µSD using Octoprint, the thumbnail and any other
+information additional to pure g-code will be stripped.
 
 ![g-code preview](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/screenshots/thumbnail1.jpg)
 
-For be able to generate g-code with thumbnail it is necessary to install [Python](https://www.python.org/downloads/) and a script/plugin in your slicer
+For be able to generate g-code with thumbnail it is necessary to install
+[Python](https://www.python.org/downloads/) and a script/plugin in your slicer
 
 First download the **correct** script/plugin:  
 
@@ -19,26 +23,31 @@ Save the downloaded script in a **known location**
   
 ![Prusa 2](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/slicer%20scripts/prusa-superslicer/prusasettings2.png)  
   
-Write the location of your Python installation and script on the slicer **Print settings / Output options:**  
+Write the location of your Python installation and script on the slicer
+**Print settings / Output options:**  
   
 ![Prusa 3](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/slicer%20scripts/prusa-superslicer/prusasettings3.png)  
   
-In **printer settings / General** write 230x180 for the G-code thumbnails. The firmware **only recognizes** thumbnails with a size of **230x180** pixel   
+In **printer settings / General** write 230x180 for the G-code thumbnails.
+The firmware **only recognizes** thumbnails with a size of **230x180** pixel   
   
 ![Prusa 1](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/slicer%20scripts/prusa-superslicer/prusasettings1.png)  
   
   
 ### For Cura
   
-Close Cura and save the downloaded script in the **custom script folder** of Cura inside of your user profile folder: `C:\Users\NameOfUser\AppData\Roaming\cura\...`, **AppData** could be a hidden folder, therefore, you must to write it on the address bar of the file explorer.
+Close Cura and save the downloaded script in the **custom script folder** of Cura
+inside of your user profile folder: `C:\Users\NameOfUser\AppData\Roaming\cura\...`,
+**AppData** could be a hidden folder, therefore, you must to write it on the
+address bar of the file explorer.
   
 ![Cura 1](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/slicer%20scripts/cura/curacopyscript.jpg)  
   
-Open Cura and press "Add a script", then select the script from the **post processing plugin popup**   
+Open Cura and press "Add a script", then select the script from the **post
+processing plugin popup**   
 
 ![Cura 2](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/slicer%20scripts/cura/curasettings1.png)  
    
 The firmware **only recognizes** thumbnails with a size of **230x180** pixel  
   
 ![Cura 3](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/slicer%20scripts/cura/curasettings2.png)  
-  

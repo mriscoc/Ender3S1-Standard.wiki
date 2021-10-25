@@ -7,11 +7,13 @@
 4. Turn off the printer, disconnect any USB cable and insert the µSD card.
 5. Turn on the printer, the upgrade firmware process will start automatically.
 6. The display will be blank until the upgrade is finished (about of 15 seconds).
-7. If you are upgrading from the original firmware or other fork, please restore defaults.
+7. If you are upgrading from the original firmware or other fork, please restore
+   defaults.
 8. Make the PID adjust and put the other calibration parameters
    
-If your display remains blank try with other µSD card, format it to MBR, FAT32 and 4069 allocation unit and put in a renamed .bin file.
-Upgrade the display firmware is not mandatory for this release.  
+If your display remains blank try with other µSD card, format it to MBR, FAT32
+and 4069 allocation unit and put in a **renamed** .bin file.
+Upgrade the display firmware is **not mandatory** for this release.  
 
 ## Remote install  
 If you have Octoprint, install the plugin [Firmware Updater](https://plugins.octoprint.org/plugins/firmwareupdater/), with this plugin you be able to transfer and flash the firmware automatically. Check the [requisites](https://github.com/OctoPrint/OctoPrint-FirmwareUpdater/blob/master/doc/marlinbft.md) of the plugin.  
@@ -21,4 +23,4 @@ If you have Octoprint, install the plugin [Firmware Updater](https://plugins.oct
 [![Watch the video](https://img.youtube.com/vi/Zv4aY6ALNLk/0.jpg)](https://youtu.be/Zv4aY6ALNLk)
 
 
-https://youtu.be/Zv4aY6ALNLk
+<https://youtu.be/Zv4aY6ALNLk>

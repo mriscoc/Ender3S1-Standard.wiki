@@ -2,21 +2,31 @@
 
 ![](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/themes/Select_Colors.jpg)    
 
-You can change the color of many UI elements going to the "Select color" sub menu in "Advanced Settings" or loading a g-code file with special color commands, after change a color you must to save settings to the EEPROM to make it permanent. If you want to apply a color theme, download the g-code file and "print" it, if you like the colors, make them permanent, saving the settings in the Control menu.  
+You can change the color of many UI elements going to the "Select color" sub
+menu in "Advanced Settings" or loading a g-code file with special color
+commands, after change a color you must to save settings to the EEPROM to make
+it permanent. If you want to apply a color theme, download the g-code file and
+"print" it, if you like the colors, make them permanent, saving the settings in
+the Control menu.  
 
-It is possible also,Ender3v2-Released embed this special color codes inside of a normal g-code file to, for example, to use the background color of the screen as an indicator of the status of the print.
+It is possible also, embed this special color codes inside of a normal g-code
+file to, for example, to use the background color of the screen as an indicator
+of the status of the print.
 
 ### Structure of the C11 g-code:
 ```
 C11 En Rn Gn Bn
 ```
 En: n refers to an UI element.   
-Rn Gn Bn: Is the color on RGB (red, green, blue) format, for the DWIN display, the red and blue color can go from 0 to 31, and the green color from 0 to 63.    
+Rn Gn Bn: Is the color on RGB (red, green, blue) format, for the DWIN display,
+the red and blue color can go from 0 to 31, and the green color from 0 to 63.    
 
 ![image](https://user-images.githubusercontent.com/2745567/115776634-f3b49300-a379-11eb-9bee-6df5e53ce556.png)
   
 # Theme files
-You can change the UI element's color by "printing" a theme file, but you must first save that file on your µSD card using a PC, you cannot use Octoprint for print o upload a theme file.   
+You can change the UI element's color by "printing" a theme file, but you must
+first save that file on your µSD card using a PC, you couldn't use Octoprint
+for print o upload a theme file.   
 
 ## Default Theme
 ![](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/themes/Print_Process.jpg)    

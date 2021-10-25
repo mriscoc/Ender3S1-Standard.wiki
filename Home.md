@@ -1,20 +1,28 @@
 # Welcome to the best Ender 3v2 firmware
-This is a professional and optimized firmware for Ender 3v2 3D printers. It is based upon original Marlin repository and has many improvements from the bugfix branch. You can get the latest version here: https://github.com/mriscoc/Marlin_Ender3v2/releases/latest.
+This is a professional and optimized firmware for Ender 3v2 3D printers.
+It is based upon original Marlin repository and has many improvements from
+the bugfix branch. You can get the latest version here: <https://github.com/mriscoc/Marlin_Ender3v2/releases/latest>.
 
 There are two main versions:
 
-- **Manual Mesh**: if you have the printer near to stock then use this version.
-- **BLTouch**: use this version if you installed the 3D/BLTouch level sensor.
+>**Manual Mesh**: if you have the printer near to stock then use this version.  
+>**BLTouch**: use this version if you installed the 3D/BLTouch level sensor.
 
 <img align="left" src="https://user-images.githubusercontent.com/2745567/112700517-58083380-8e5c-11eb-9b7a-419c111cb6e1.jpg" width="270" height="480" />
 <img  src="https://user-images.githubusercontent.com/2745567/112699876-cba94100-8e5a-11eb-8648-00283d036b52.jpg" width="270" height="480" />
 
-The binary files of this release are up to date and you can download them from the assets at the bottom of this page. To know if you have the last release go to the info page in the display of your printer and compare the release build date with the name of the binary file. The filename follows the convention:  
+You can download the __latest binaries__ from the assets at the bottom of
+the __[release page](https://github.com/mriscoc/Marlin_Ender3v2/releases/latest)__.
+To know if you have the last release go to the info page in the display
+of your printer and compare the release build date with the name of the
+binary file. The filename follows the convention:  
   
-**Manual mesh version:** Ender3v2-422-ManualMesh-**YYYYMMDD-HHMMSS**.bin
-**3D/BLTouch version:**  Ender3v2-422-BLTouch-**YYYYMMDD-HHMMSS**.bin
+**Manual mesh version:** Ender3v2-422-ManualMesh-**YYYYMMDD**.bin
+**3D/BLTouch version:**  Ender3v2-422-BLTouch-**YYYYMMDD**.bin
   
-Where YYYYMMDD-HHMMSS indicates the date and time of the build. 422 refers to the mainboard version 4.2.2, and 427 is for the 4.2.7 mainboard version. The V6 versions has support for the V6 Volcano hot ends.
+Where YYYYMMDD indicates the date of the build. 422 refers to the mainboard
+version 4.2.2, and 427 is for the 4.2.7 mainboard version. The V6 versions
+has support for the E3D V6 Volcano hot ends.
 
 <img src="https://cdn.shopify.com/s/files/1/0046/3781/8929/files/1-11.jpg" width="320" height="320" />
 
