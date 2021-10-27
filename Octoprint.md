@@ -10,7 +10,7 @@ to embed M117 commands to see, for example, the layer and Z height.
 ## Important ##
 Raspberry Pi and many other hosts (PC) energize the USB port through the +V pin, it
 can be dangerous for your host or for the printer connect a USB cable directly, also,
-that could cause interferences and produce some glitches in the screen and communication,
+that could cause interferences, produce some glitches in the screen and communication,
 see here <https://community.octoprint.org/t/put-tape-on-the-5v-pin-why-and-how/13574>. 
 It is important that you disable the +V pins as indicated in the next picture.
 
