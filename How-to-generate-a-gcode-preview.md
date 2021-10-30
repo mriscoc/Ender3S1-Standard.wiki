@@ -50,4 +50,6 @@ processing plugin popup**
    
 The firmware **only recognizes** thumbnails with a size of **230x180** pixel  
   
-![Cura 3](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/slicer%20scripts/cura/curasettings2.png)  
+![Cura 3](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/slicer%20scripts/cura/curasettings2.png)   
+
+Pay attention to the name of the selected script `Create JPEG Thumbnail`
