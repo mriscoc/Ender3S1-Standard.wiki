@@ -20,11 +20,16 @@ bed and about of -3.5 for flex thin bed, but you need to adjust it according
 to your setup.  
 
 ## Tutorials to get the z-offset: ##
-Steps to set the Z Offset:
-1. Level the bed with the leveling knobs, Menu Prepare / Manual Leveling (Bed tramming)
-1. Menu Prepare / Auto home
-1. Menu Prepare / Move Axis / Z &larr; 0.0
-1. Menu Prepare / Probe Z Offset
+The latest version of this firmware implements the Z Probe Wizard  
+  
+![](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/screenshots/z-probe-wizard.jpg)  
+
+You can easily adjust the Z offset following these steps:
+1. If you didn't do it before, level the bed with the leveling knobs, you can use the menu Prepare / Manual Leveling (Bed tramming)
+1. Go to menu Prepare / `Z Probe Wizard`
+1. Choose `Move Z to 0`, the printer will do an auto home and move the nozzle to the center of the bed, then the nozzle will
+   go down to the current 0 position.
+1. Choose `Probe Z Offset` and set the correct value as usual (paper method)
 
 * <https://www.youtube.com/watch?v=y_1Kg45APko>
 * <https://www.webcarpenter.com/blog/162-3D-Print---How-to-calibrate-Z-offset-with-a-BLTouch-bed-leveling-probe-sensor>
