@@ -31,6 +31,8 @@ You can easily adjust the Z offset following these steps:
    go down to the current 0 position.
 1. Choose `Probe Z Offset` and set the correct value as usual (paper method)
 
+Other methods to set the Z Offset can be found in these videos:  
+  
 * <https://www.youtube.com/watch?v=y_1Kg45APko>
 * <https://www.webcarpenter.com/blog/162-3D-Print---How-to-calibrate-Z-offset-with-a-BLTouch-bed-leveling-probe-sensor>
 
