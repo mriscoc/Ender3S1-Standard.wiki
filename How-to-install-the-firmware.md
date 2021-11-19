@@ -15,6 +15,12 @@ If your display remains blank try with other µSD card, format it to MBR, FAT32
 and 4069 allocation unit and put in a **renamed** .bin file.
 Upgrade the display firmware is **not mandatory** for this release.  
 
+If you did change the DWIN_SET before and got a display as this:  
+  
+![Incompatible DWIN_SET](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/display%20assets/Incompatible_DWIN_SET.jpg)  
+
+Then you need to update to a **compatible** display firmware and DWIN_SET assets. You will find the instructions to download and install the `display assets` from here: https://github.com/mriscoc/Marlin_Ender3v2/tree/Ender3v2-Released/display%20assets
+
 ## Remote install  
 If you have Octoprint, install the plugin [Firmware Updater](https://plugins.octoprint.org/plugins/firmwareupdater/), with this plugin you be able to transfer and flash the firmware automatically. Check the [requisites](https://github.com/OctoPrint/OctoPrint-FirmwareUpdater/blob/master/doc/marlinbft.md) of the plugin.  
   
