@@ -25,3 +25,11 @@ about how to enable firmware retract can be found here:
 - [For Cura you need the Printer Settings plugin](https://marketplace.ultimaker.com/app/cura/plugins/fieldofview/PrinterSettingsPlugin)
 
 ![Sebastiaan Dammann - In PrusaSlicer you can find the firmware retraction setting in the “General -> Advanced” section](https://damsteen.nl/images/blog/2021-05-06-adjustable-retractions-during-printing-with-marlin-firmware-retractions/prusa-slicer.png)
+
+It is not necessary to add any code to your start g-code script, but for Super/PrusaSlicer you can add this g-code to preset the firmware retraction parameters to be the same as the setting of the slicer.
+
+```
+; Setup firmware retraction settings
+M207 F{ retract_speed[0] * 60} S[retract_length_0] Z[retract_lift_0]
+M208 F{ deretract_speed[0] * 60} S[retract_restart_extra_0]
+```
