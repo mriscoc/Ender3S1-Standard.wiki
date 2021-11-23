@@ -19,10 +19,10 @@ For use **Firmware Retract** you must to instruct to your **slicer** to use G10/
 g-codes instead the usual extruder movement commands. Some good information
 about how to enable firmware retract can be found here:  
 - [Marlin documentation about firmware retract](https://marlinfw.org/docs/features/fwretract.html)
-- [Sebastiaan Dammann blog](https://damsteen.nl/blog/2021/05/06/adjustable-retractions-during-printing-with-marlin-firmware-retractions)
-- [Slic3r and Marlin configuration for RepRap FW retraction](https://blog.prusaprinters.org/slic3r-and-marlin-configuration-for-reprap-firmware-retraction-2_3686/)
 - [Using Firmware Retraction with Simplify3D](http://thrinter.com/using-firmware-retraction-with-simplify3d/)
 - [For Cura you need the Printer Settings plugin](https://marketplace.ultimaker.com/app/cura/plugins/fieldofview/PrinterSettingsPlugin)
+- [Sebastiaan Dammann blog](https://damsteen.nl/blog/2021/05/06/adjustable-retractions-during-printing-with-marlin-firmware-retractions)
+- [Slic3r and Marlin configuration for RepRap FW retraction](https://blog.prusaprinters.org/slic3r-and-marlin-configuration-for-reprap-firmware-retraction-2_3686/)
 
 ![Sebastiaan Dammann - In PrusaSlicer you can find the firmware retraction setting in the “General -> Advanced” section](https://damsteen.nl/images/blog/2021-05-06-adjustable-retractions-during-printing-with-marlin-firmware-retractions/prusa-slicer.png)
 
