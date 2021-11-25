@@ -43,7 +43,7 @@ address bar of the file explorer.
   
 ![Cura 1](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/slicer%20scripts/cura/curacopyscript.jpg)  
   
-Open Cura, go to menu open Extensions > Post Processing > Modify G-Code and press "Add a script", then select the script from the **post
+Open Cura, go to menu Extensions > Post Processing > Modify G-Code and press "Add a script", then select the script from the **post
 processing plugin popup**   
 
 ![Cura 2](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/slicer%20scripts/cura/curasettings1.png)  
