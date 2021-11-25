@@ -36,7 +36,7 @@ The firmware **only recognizes** thumbnails with a size of **230x180** pixel
   
 ### For Cura
   
-Go to the `Help` menu on Cura and select `Show Configuration Folder` in Windows you will get an explorer opened in the path inside of your user profile folder: `C:\Users\NameOfUser\AppData\Roaming\cura\...`, Close **Cura** and save the downloaded script in the `scripts` folder:
+Go to the `Help` menu on **Cura** and select `Show Configuration Folder` in Windows you will get an explorer opened in the path inside of your user profile folder: `C:\Users\NameOfUser\AppData\Roaming\cura\...`, Close **Cura** and save the downloaded script in the `scripts` folder:
   
 ![Cura 1](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/slicer%20scripts/cura/curacopyscript.jpg)  
   
