@@ -28,7 +28,7 @@ Write the location of your Python installation and script on the slicer
   
 ![Prusa 3](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/slicer%20scripts/prusa-superslicer/prusasettings3.png)  
   
-In **printer settings / General** write 230x180 for the G-code thumbnails.
+Requires expert mode to be enabled in the upper right corner of the program to see the setting. In **printer settings / General** write 230x180 for the G-code thumbnails.
 The firmware **only recognizes** thumbnails with a size of **230x180** pixel   
   
 ![Prusa 1](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/slicer%20scripts/prusa-superslicer/prusasettings1.png)  
@@ -43,7 +43,7 @@ address bar of the file explorer.
   
 ![Cura 1](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/slicer%20scripts/cura/curacopyscript.jpg)  
   
-Open Cura and press "Add a script", then select the script from the **post
+Open Cura, go to menu open Extensions > Post Processing > Modify G-Code and press "Add a script", then select the script from the **post
 processing plugin popup**   
 
 ![Cura 2](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/slicer%20scripts/cura/curasettings1.png)  
