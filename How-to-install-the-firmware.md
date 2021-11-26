@@ -15,6 +15,8 @@ If your display remains blank try with other µSD card, format it to MBR, FAT32
 and 4069 allocation unit and put in a **renamed** .bin file.
 Upgrade the display firmware is **not mandatory** for this release.  
 
+https://user-images.githubusercontent.com/2745567/143180943-f69f5967-34c1-421f-86a1-466ecccab97d.mp4
+
 If you did change the DWIN_SET before and got a display as this:  
   
 ![Incompatible DWIN_SET](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/display%20assets/Incompatible_DWIN_SET.jpg)  
