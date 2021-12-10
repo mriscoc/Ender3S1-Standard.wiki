@@ -6,7 +6,7 @@ information additional to pure g-code could be stripped.
 ![g-code preview](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/screenshots/thumbnail1.jpg)
 
 For be able to generate g-code with thumbnail it is necessary to install
-[Python](https://www.python.org/downloads/) and a script/plugin in your slicer
+[Python 3](https://www.python.org/downloads/) and a script/plugin in your slicer
 
 First download the **correct** script/plugin:  
 
