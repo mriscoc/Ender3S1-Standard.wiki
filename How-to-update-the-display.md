@@ -1,3 +1,5 @@
+If you have the stock icons and display assets you don't need to update the display to use this Ender3v2 firmware.
+
 # Display firmware, boot image and icons compilations
 This page list the display assets compilations compatible with [MRISCOC's](https://github.com/mriscoc/Marlin_Ender3v2/releases/latest) firmware fork.
 
