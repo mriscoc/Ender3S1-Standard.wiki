@@ -1,3 +1,5 @@
+Download the last binary from the **[release page](https://github.com/mriscoc/Marlin_Ender3v2/releases/latest)**.
+
 ## Manual install  
 
 1. Insert a blank and MBR, FAT32 and 4069 allocation unit formatted µSD in your PC/Mac
