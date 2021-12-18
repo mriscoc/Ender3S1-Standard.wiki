@@ -1,4 +1,4 @@
-Download the last binary from the **[release page](https://github.com/mriscoc/Marlin_Ender3v2/releases/latest)**.
+Download the latest binary from the **[release page](https://github.com/mriscoc/Marlin_Ender3v2/releases/latest)**.
 
 ## Manual install  
 
