@@ -6,7 +6,7 @@ In the Manual mesh version, the nozzle moves over each corner position and then 
 
 In the BLTouch version the corners leveling is semi-assisted, the printer does a z-home and moves the BLTouch over the leveling point then does a metering taking the relative distance between the corner and Z=0, the result of this relative height is showed in the display. You can adjust the leveling knobs until the values are similar in the four corners, they don't need to be zero because when the bed is warped (most of them are concave, see Fig 1), the corners are always higher than the center z=0 that is taken as reference. A slight difference between the corner heights of about 0,05 mm is enough.
 
-Fig 1. Warped bed as seen with the Octoprint plugin Bed visualizer.
+Fig 1. Warped bed as seen with the Octoprint plugin Bed visualizer.  
 <img src="https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/screenshots/Bed-visualizer.png" width="300" />
 
 **Note1**: If your BLTouch doesn't go to some points, you have unreachable points because your probe/home offsets, try to increase the probe margin in the probe settings menu.  
