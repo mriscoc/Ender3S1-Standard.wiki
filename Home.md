@@ -32,7 +32,7 @@ has support for the E3D V6 Volcano hot ends.
 * [Facebook](https://www.facebook.com/groups/ender3v2firmware)
 
 ## Donations
-Thank you for your support, I receive donations through [Patreon](https://www.patreon.com/mrisco) and [Paypal](https://www.paypal.com/paypalme/mriscoc)   
+Thank you for your support, I receive donations through [Patreon](https://www.patreon.com/mriscoc) and [Paypal](https://www.paypal.com/paypalme/mriscoc)   
 
 [<img src="https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif">](https://www.paypal.com/donate?business=85SPAAR6UZEE8&currency_code=USD)
 
