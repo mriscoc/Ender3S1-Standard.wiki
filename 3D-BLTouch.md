@@ -27,7 +27,7 @@ The latest version of this firmware implements the Z Probe Wizard
 You can easily adjust the Z offset following these steps:
 1. If you didn't do it before, level the bed with the leveling knobs, you can use the menu [Prepare/Manual Leveling (Bed tramming)](https://github.com/mriscoc/Marlin_Ender3v2/wiki/Manual-leveling-(leveling-bed-corners)-menu)
 1. Go to menu Prepare / `Z Probe Wizard`
-1. Choose `Move Z to 0`, the printer will do an auto home and move the nozzle to the center of the bed, then the nozzle will
+1. Choose `Move Z to Home`, the printer will do an auto home and move the nozzle to the center of the bed, then the nozzle will
    go down to the current 0 position.
 1. Choose `Probe Z Offset` and set the correct value as usual (paper method)
 
