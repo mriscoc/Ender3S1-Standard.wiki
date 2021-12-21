@@ -3,9 +3,9 @@ automatically embedded using a script in the slicer. **Warning!** if you send
 the g-code file to the µSD using Octoprint, the thumbnail and any other
 information additional to pure g-code could be stripped.
 
+CHEP video review of the g-code preview feature: <https://youtu.be/Q-OA9_t9bGc>   
+  
 [![CHEP video review of the g-code preview](https://img.youtube.com/vi/Q-OA9_t9bGc/sddefault.jpg)](https://youtu.be/Q-OA9_t9bGc)
-
-<https://youtu.be/Q-OA9_t9bGc>
 
 For be able to generate g-code with thumbnail it is necessary to install
 **[Python 3](https://www.python.org/downloads/)** and a script/plugin in your slicer
