@@ -9,7 +9,7 @@ There are two main versions:
 >**BLTouch**: use this version if you installed the 3D/BLTouch level sensor.
 
 <img align="left" src="https://user-images.githubusercontent.com/2745567/112700517-58083380-8e5c-11eb-9b7a-419c111cb6e1.jpg" width="270" height="480" />
-<img  src="https://user-images.githubusercontent.com/2745567/112699876-cba94100-8e5a-11eb-8648-00283d036b52.jpg" width="270" height="480" />
+<img  src="https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/screenshots/main.jpg" width="270" height="480" />
 
 You can download the __latest binaries__ from the assets at the bottom of
 the __[release page](https://github.com/mriscoc/Marlin_Ender3v2/releases/latest)__.
