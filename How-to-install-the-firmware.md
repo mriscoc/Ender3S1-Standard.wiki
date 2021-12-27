@@ -2,7 +2,7 @@ Download the latest binary from the **[release page](https://github.com/mriscoc/
 
 ## Manual install  
 
-1. Insert a blank and MBR, FAT32 and 4069 allocation unit formatted µSD in your PC/Mac
+1. Insert a blank and MBR, FAT32 and 4096 allocation unit formatted µSD in your PC/Mac
 2. Copy the .bin file to the root of the card
 3. Ensure that the name of the file was not previously used to update the printer.
    If necessary, rename the file.
