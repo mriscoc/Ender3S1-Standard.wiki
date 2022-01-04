@@ -41,9 +41,14 @@ Other methods to set the Z Offset can be found in these videos:
 G28 ; Home all axes
 M420 S1 Z2 ; Use mesh level upto 2 mm
 ```
+
 >  **Note**: if you have your printer connected to Octoprint, and you try to print a g-code with the `M420` without 
 a valid mesh you can get an `M112` error. Please follow [this guide](https://github.com/mriscoc/Marlin_Ender3v2/wiki/Octoprint#error-handling)
-to change the error handing in Octoprint.  
+to change the error handing in Octoprint.   
+
+If the mesh level compensation is enabled while printing you can see the color change in the z-offset icon:   
+![](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/screenshots/mesh-leveling-status.jpg)   
+   
    
 [![Watch the video](https://img.youtube.com/vi/qzYJC2AHbW8/maxresdefault.jpg)](https://youtu.be/qzYJC2AHbW8)
 
