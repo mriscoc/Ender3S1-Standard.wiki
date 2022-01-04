@@ -36,6 +36,8 @@ Other methods to set the Z Offset can be found in these videos:
 * <https://www.youtube.com/watch?v=y_1Kg45APko>
 * <https://www.webcarpenter.com/blog/162-3D-Print---How-to-calibrate-Z-offset-with-a-BLTouch-bed-leveling-probe-sensor>
 
+## Enable Mesh level compensation  
+
 **Put in the start Gcode script of the slicer (Cura, Simplify, Prusaslicer, Superslicer, etc.) after the `G28` the commands:**
 ```
 G28 ; Home all axes
@@ -49,7 +51,7 @@ to change the error handing in Octoprint.
 If the mesh level compensation is enabled while printing you can see the color change in the z-offset icon:   
 ![](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/screenshots/mesh-leveling-status.jpg)   
    
-   
+## High speed mode video   
 [![Watch the video](https://img.youtube.com/vi/qzYJC2AHbW8/maxresdefault.jpg)](https://youtu.be/qzYJC2AHbW8)
 
 <https://youtu.be/qzYJC2AHbW8>
