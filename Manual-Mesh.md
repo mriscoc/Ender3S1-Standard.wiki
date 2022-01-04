@@ -4,7 +4,7 @@ In latest version it is possible to launch the manual mesh from the screen, it
 automatically preheats the bed and allows you precisely adjust Z and go to the
 next point. Do not forget to save the mesh at the end.
 
-## Enable Mesh level compensation  
+### Enable Mesh level compensation  
 
 Put in the **start Gcode script** of the slicer (Cura, Simplify, Prusaslicer,
 Superslicer, etc.) after the `G28` the commands:  
