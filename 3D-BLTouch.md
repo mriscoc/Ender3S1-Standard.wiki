@@ -38,7 +38,7 @@ Other methods to set the Z Offset can be found in these videos:
 
 ## Enable Mesh level compensation  
 
-**Put in the start Gcode script of the slicer (Cura, Simplify, Prusaslicer, Superslicer, etc.) after the `G28` the commands:**
+Put in the **start Gcode script** of the slicer (Cura, Simplify, Prusaslicer, Superslicer, etc.) after the `G28` the commands:  
 ```
 G28 ; Home all axes
 M420 S1 Z2 ; Use mesh level upto 2 mm
