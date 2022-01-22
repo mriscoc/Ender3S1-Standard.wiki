@@ -1,18 +1,12 @@
 # Welcome to the best Ender 3S1 firmware
 This is a professional and optimized firmware for Ender 3S1 3D printers.
 It is based upon original Marlin repository and has many improvements from
-the bugfix branch. You can get the latest version here: <https://github.com/mriscoc/Marlin_Ender3S1/releases/latest>.
+the bugfix branch. You can get the latest version here: <https://github.com/mriscoc/Ender3S1/releases/latest>.
 
-There are two main versions:
-
->**Manual Mesh**: if you have the printer near to stock then use this version.  
->**BLTouch**: use this version if you installed the 3D/BLTouch level sensor.
-
-<img align="left" src="https://user-images.githubusercontent.com/2745567/112700517-58083380-8e5c-11eb-9b7a-419c111cb6e1.jpg" width="270" height="480" />
 <img  src="https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/screenshots/main.jpg" width="270" height="480" />
 
 You can download the __latest binaries__ from the assets at the bottom of
-the __[release page](https://github.com/mriscoc/Marlin_Ender3S1/releases/latest)__.
+the __[release page](https://github.com/mriscoc/Ender3S1/releases/latest)__.
 To know if you have the last release go to the info page in the display
 of your printer and compare the release build date with the name of the
 binary file. The filename follows the convention:  
@@ -24,7 +18,7 @@ Where YYYYMMDD indicates the date of the build.
 <img src="https://cdn.shopify.com/s/files/1/0046/3781/8929/files/1-11.jpg" width="320" height="320" />
 
 ## Community links
-* [Telegram](https://t.me/Ender3v2_Firmware)
+* [Telegram]
 * [Reddit](https://www.reddit.com/r/Ender3v2Firmware) 
 * [Facebook](https://www.facebook.com/groups/ender3s1printer)
 
@@ -35,7 +29,7 @@ Thank you for your support, I receive donations through [Patreon](https://www.pa
 
 # Firmware features
 
-* Improved support for Manual Mesh and 3D/BLTouch
+* Improved support for CRTouch
 * Power Lost recovery enable by default (M413)
 * Manual leveling assistant 
 * Long filename support with scroll
@@ -64,7 +58,7 @@ Thank you for your support, I receive donations through [Patreon](https://www.pa
 * Assisted Bed Tramming
 * Custom pre-heat
 * Enable/disable beeps sound
-* New print g-code preview (use [this ](https://github.com/mriscoc/Marlin_Ender3S1/wiki/How-to-generate-a-gcode-preview)guide)
+* New print g-code preview (use [this ](https://github.com/mriscoc/Ender3S1/wiki/How-to-generate-a-gcode-preview)guide)
 * New print done screen
 * Two decimal positions for axis coordinates value
 * New Z-Offset wizard
@@ -77,12 +71,7 @@ Thank you for your support, I receive donations through [Patreon](https://www.pa
 
 ![latest release](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/screenshots/New-beta.gif)
 
-### Manual mesh
-* Assisted manual mesh leveling menu
-* Selectable mesh points from 2x2 to 7x7
-* Mesh viewer
-
-### 3D/BLTouch
+### CRTouch
 * Safe Probe Z-Homing
 * Bed auto level
 * High speed probe
@@ -160,15 +149,15 @@ Thank you for your support, I receive donations through [Patreon](https://www.pa
 **A lot of additions and fixes from Bugfix development branch**
 
 ## More info on the wiki pages ##
-- [**How to install the firmware**](https://github.com/mriscoc/Marlin_Ender3S1/wiki/How-to-install-the-firmware)
+- [**How to install the firmware**](https://github.com/mriscoc/Ender3S1/wiki/How-to-install-the-firmware)
 
-- [**Octoprint settings**](https://github.com/mriscoc/Marlin_Ender3S1/wiki/Octoprint)
+- [**Octoprint settings**](https://github.com/mriscoc/Ender3S1/wiki/Octoprint)
 
-- [**How to make the Manual Mesh**](https://github.com/mriscoc/Marlin_Ender3S1/wiki/Manual-Mesh)
+- [**How to make the Manual Mesh**](https://github.com/mriscoc/Ender3S1/wiki/Manual-Mesh)
 
-- [**How to install a 3D/BLTouch**](https://github.com/mriscoc/Marlin_Ender3S1/wiki/3D-BLTouch)
+- [**How to install a 3D/BLTouch**](https://github.com/mriscoc/Ender3S1/wiki/3D-BLTouch)
 
-- [**How to apply a color theme**](https://github.com/mriscoc/Marlin_Ender3S1/wiki/Color-Themes)
+- [**How to apply a color theme**](https://github.com/mriscoc/Ender3S1/wiki/Color-Themes)
 
 ## Remarks ##
 Please remember that it is a preliminary and bugfix release be careful. If you are an advanced user, you can get the last **experimental** version at the Telegram firmware group: https://t.me/Ender3v2_Firmware where we test the firmware and has new features added. When this version gets tested enough is renamed to **BETA** and is available to be tested by anyone, at this time, the previous BETA is released as Ender3v2. For compile yourself, grab the current base [source files](https://github.com/mriscoc/Marlin_Ender3v2) then apply the correct configuration files from the configurations folder, most of the more recent features or additions will be released through pull requests to the official Marlin repository.
