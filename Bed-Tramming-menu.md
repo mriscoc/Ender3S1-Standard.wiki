@@ -11,4 +11,4 @@ Fig 1. Warped bed as seen with the Octoprint plugin Bed visualizer.
 For example, the points at right are reachable positions if:
 > Max X position (248) + Probe X Offset (-42) **>** Bed X size (230) - Probe Margin (30) 
 
-**Note2**: If your printer has a CRTouch , now there are new ways to do the first bed leveling (leveling bed corners) selecting a 2x2 mesh and see the results on the mesh viewer, you will be able to adjust the knobs and redo the 2x2 mesh until the four values are similar. Finally, if you have a terminal (Octoprint or Pronterface) you can use the g-code G35 and the printer will tell you how to move the knobs
+**Note2**: Now there are new ways to do the first bed leveling (leveling bed corners) selecting a 2x2 mesh and see the results on the mesh viewer, you will be able to adjust the knobs and redo the 2x2 mesh until the four values are similar. Finally, if you have a terminal (Octoprint or Pronterface) you can use the g-code G35 and the printer will tell you how to move the knobs
