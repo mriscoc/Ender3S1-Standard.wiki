@@ -102,7 +102,7 @@ Install the plugin [Firmware Updater](https://plugins.octoprint.org/plugins/firm
   
 ![](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/screenshots/octoprint-firmware-update.jpg)
 
-**For Ender 3v2**  
+**For Ender 3S1**  
 ![](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/screenshots/octoprint-firmware-update-3.jpg)
 
 **Select file and press "Flash from file"**  
