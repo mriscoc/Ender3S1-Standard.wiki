@@ -1,8 +1,5 @@
 Use M851 or the [**Probe Offset menu**](https://github.com/mriscoc/Ender3S1/wiki/Probe-Offsets-menu)
-on Advanced Settings to change according to your support, do not forget to save with M500.
-For the indicated support the z-offset is about of -1.7 mm for the stock glass
-bed and about of -3.5 for flex thin bed, but you need to adjust it according
-to your setup.  
+on Advanced Settings to change according to your CRTouch position, do not forget to save with M500.
 
 ## Tutorials to get the z-offset: ##
 The latest version of this firmware implements the Z Probe Wizard  
