@@ -1,3 +1,5 @@
+The CRTouch allows to correct the surface imperfections of the bed, that do not avoid to you of do the [**bed tramming**](https://github.com/mriscoc/Ender3S1/wiki/Bed-Tramming-menu), but can help to do it very simple.  
+
 Use M851 or the [**Probe Offset menu**](https://github.com/mriscoc/Ender3S1/wiki/Probe-Offsets-menu)
 on Advanced Settings to change according to your CRTouch position, do not forget to save with M500.
 
