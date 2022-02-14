@@ -3,8 +3,6 @@ This is a professional and optimized firmware for Ender 3S1 3D printers.
 It is based upon original Marlin repository and has many improvements from
 the bugfix branch. You can get the latest version here: <https://github.com/mriscoc/Ender3S1/releases/latest>.
 
-<img  src="https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/screenshots/main.jpg" width="270" height="480" />
-
 You can download the __latest binaries__ from the assets at the bottom of
 the __[release page](https://github.com/mriscoc/Ender3S1/releases/latest)__.
 To know if you have the last release go to the info page in the display
@@ -18,7 +16,7 @@ Where YYYYMMDD indicates the date of the build.
 <img src="https://cdn.shopify.com/s/files/1/0046/3781/8929/files/1-11.jpg" width="320" height="320" />
 
 ## Community links
-* [Telegram]
+* [Telegram](https://t.me/ender3v2s1firmware)
 * [Reddit](https://www.reddit.com/r/Ender3v2Firmware) 
 * [Facebook](https://www.facebook.com/groups/ender3s1printer)
 
