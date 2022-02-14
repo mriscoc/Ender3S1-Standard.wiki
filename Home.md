@@ -129,6 +129,6 @@ Thank you for your support, I receive donations through [Patreon](https://www.pa
 
 - [**Octoprint settings**](https://github.com/mriscoc/Ender3S1/wiki/Octoprint)
 
-- [**How to configure the CRTouch**](https://github.com/mriscoc/Ender3S1/wiki/3D-BLTouch)
+- [**How to configure the CRTouch**](https://github.com/mriscoc/Ender3S1/wiki/CRTouch)
 
 https://user-images.githubusercontent.com/2745567/132629145-91b0f4f2-e3e5-4eff-98d4-196ad66ea8b6.mp4
